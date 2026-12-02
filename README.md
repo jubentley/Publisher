@@ -15,6 +15,7 @@ Replicate the strings in the array <em>private static string[,] location</em> of
             @"E:\WEB\justinbentley.dev\justinbentley.dev",    // .csproj directory
             @"justinbentley.dev.csproj",                      // .csproj name
             "IISProfile1"                                     // web deploy publish profile name
-        };
+        },{
+            @"E:\WEB\justinbentley.dev\justinbentley.dev",    // .csproj directory
 ```
 ## Pics
