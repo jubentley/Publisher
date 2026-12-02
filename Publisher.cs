@@ -37,22 +37,33 @@ namespace Publisher
                     Console.ForegroundColor = ConsoleColor.Yellow;
                     Console.WriteLine($" {location[i, 0]}");
                 }
-                Console.WriteLine();
                 Console.ForegroundColor = ConsoleColor.Cyan;
                 readLine = Console.ReadLine();
                 Console.ForegroundColor = ConsoleColor.Yellow;
                 if (int.TryParse(readLine, out int number))
                 {
                     input = number - 1;
-                    if (input < location.GetLength(0) && input >= 0) { await Publish(input); }
+                    if (input < location.GetLength(0) && input >= 0) {
+                        await Publish(input); 
+                    } else { 
+                        RewriteRed(readLine); 
+                    };
                 } else
                 {
-                    if (readLine == "Q" || readLine == "q") { running = false; }
-                    input = 255;
+                    if (readLine == "Q" || readLine == "q") { 
+                        running = false; 
+                    } else { 
+                        RewriteRed(readLine); 
+                    };
                 }
             }
             return 0;
-
+        }
+        public static void RewriteRed(string? readLine)
+        {
+            Console.SetCursorPosition(Console.CursorLeft, Console.CursorTop - 1);
+            Console.ForegroundColor = ConsoleColor.Red;
+            Console.WriteLine(readLine);
         }
         public static async Task<int> Publish(int input)
         {
@@ -97,8 +108,13 @@ namespace Publisher
                 if (exitCode == 0)
                 {
                     Console.ForegroundColor = ConsoleColor.Green;
-                    Console.WriteLine("\nPublish succeeded.");
-                } else
+                    Console.Write($"\nPublish success");
+                    Console.ForegroundColor = ConsoleColor.Yellow;
+                    Console.Write($" -> ");
+                    Console.ForegroundColor = ConsoleColor.Green;
+                    Console.WriteLine($"{Path.GetFileName(location[input, 0])}\n");
+                }
+                else
                 {
                     Console.ForegroundColor = ConsoleColor.Red;
                     Console.WriteLine($"\nPublish FAILED (exit code {exitCode}).");
@@ -108,7 +124,6 @@ namespace Publisher
             {
                 Console.WriteLine($"\nERROR: {ex.Message}");
             }
-
             return exitCode;
         }
     }
