@@ -20,3 +20,5 @@ Replicate the strings in the array <em>private static string[,] location</em> of
 ```
 Has been tested on .Net Core 8 and 10 though I believe this should work with all versions of .Net Core and .Net Framework.
 ## Pics
+![og-image](PublisherSerial.PNG)
+![og-image](PublisherError.PNG)
