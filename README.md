@@ -1,7 +1,7 @@
 # Publisher
 
 ## Intro
-Insert persistent IIS Web Deploy details of multiple sites, publish sites singularly or serially to IIS Web Server. .Net Core 8,9,10,11.
+Store details for Web Deploy of many sites. Application to call Web Deploy CLI and simplify Web Publishing to IIS. .Net Core 8,9,10,11.
 
 ## Situation
 I have always published websites and services in all versions of .Net Core and Framework using Visual Studio inbuilt Publish/Web Deploy to a remote IIS Windows Web Server. I have delved deeply into this and there simply seems to be an error in Net 10+ and all it does is return an error ERROR_USER_NOT_ADMIN. I have tried ADMIN, rebuilding from scratch in .slnx, publishing a wholly unedited new project, everything I (and AI) can think of. It builds fine (the sites), no issue, works no problem, will publish no problem simply if any version of .Net Core is selected thats not .Net Core 10+, even in VS26. As strange as it sounds my research suggests its related to having a % symbol in my password.
