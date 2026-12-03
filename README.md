@@ -23,4 +23,4 @@ Has been tested on .Net Core 8, 10 and 11. Will not work with .Net Framework.
 ![og-image](PublisherSerial.PNG)
 <i>Publisher running normally</i>
 ![og-image](PublisherError.PNG)
-<i>Picture provided only to indicate errors will be displayed properly</i>
+<i>Picture provided to indicate errors will be displayed properly</i>
