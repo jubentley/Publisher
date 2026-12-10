@@ -1,6 +1,7 @@
 # Publisher
 
 ## Intro
+\* Publish function not working within Visual Studio. <br/>
 VS Web Deploy Publish not functioning in .Net 10+. Store details for Web Deploy of many sites. Application to call Web Deploy CLI and simplify Web Publishing to IIS. .Net Core 8,9,10,11.
 
 ## Situation
