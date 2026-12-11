@@ -22,6 +22,6 @@ Replicate the strings in the array <em>private static string[,] location</em> of
 Has been tested on .Net Core 8, 10 and 11. Will not work with .Net Framework.
 ## Pics
 ![og-image](PublisherSerial.PNG)
-<i>Publisher running normally</i>
+<i>Publisher running normally</i><br/><br/>
 ![og-image](PublisherError.PNG)
 <i>Picture provided to indicate errors will be displayed properly</i>
