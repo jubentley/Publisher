@@ -1,8 +1,11 @@
 # Publisher
 
+## Why?
+Publish function not working within Visual Studio for .Net Core 10+
+
 ## Intro
-\* Publish function not working within Visual Studio. <br/>
-VS Web Deploy Publish not functioning in .Net 10+. Store details for Web Deploy of many sites. Application to call Web Deploy CLI and simplify Web Publishing to IIS. .Net Core 8,9,10,11.
+Application to store details for an arbitrary number of sites and call Web Deploy CLI by pressing a button. <br/>
+VS Web Deploy Publish not functioning in .Net 10+. .Net Core 8,9,10,11.
 
 ## Situation
 I have always published websites and services in all versions of .Net Core and Framework using Visual Studio inbuilt Publish/Web Deploy to a remote IIS Windows Web Server. I have delved deeply into this and there simply seems to be an error in Net 10+ and all it does is return an error ERROR_USER_NOT_ADMIN. I have tried ADMIN, rebuilding from scratch in .slnx, publishing a wholly unedited new project, everything I (and AI) can think of. It builds fine (the sites), no issue, works no problem, will publish no problem simply if any version of .Net Core is selected thats not .Net Core 10+, even in VS26. As strange as it sounds my research suggests its related to having a % symbol in my password.
